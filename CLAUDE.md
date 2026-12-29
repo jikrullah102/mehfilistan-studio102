@@ -24,6 +24,7 @@ Services: stage decoration, LED, sound, lighting, branding, media coverage, docu
 - `studio/news.js`: `folds()` (folded-paper backdrop, main03), `umbrellas()` (reel05), `tvwall()` (reel06), plus printing press, newspaper stacks, TV, people, `photo()` and `glide()` camera path.
 - `studio/kit.js`: skeleton for new films (`setup(layout)`, `film({...})`, `ground`, `screen`, `crowd`, `ripples`, `pop`). Start new films from it.
 - Used sets, do not repeat: `sets4.js` fan (main04), equaliser (reel07), ribbons (reel08); `sets5.js` hive (main05), portal (reel09), drapes (reel10); `sets6.js` scallops (main06), avenue (reel11), chevrons (reel12).
+- Thumbnails: every video gets one. Add a row to `studio/thumbs.json` (short hook, key phrase starts with `*`), then `node thumb.cjs ../output/thumbnails <name>`.
 - `studio/queue.sh - <film>...` renders several films in turn.
 - `studio/press.js`: newspaper and TV news cards for media coverage scenes (used in reel01, main01).
 - A film is `studio/<name>.js`: sets `window.FILM`, exports nothing, defines `window.seek(t)`, sets `window.ready`. Names starting with `main` render at 1920x1080, others at 1080x1920.

@@ -1,0 +1,21 @@
+// node thumb.cjs outdir [name,name..] : thumbnails from the films' own scenes. Add a row to thumbs.json for each new film.
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
+const [,,out,only]=process.argv,ty={'.html':'text/html','.js':'text/javascript','.ttf':'font/ttf','.json':'application/json','.css':'text/css'};
+const all=JSON.parse(fs.readFileSync(path.join(__dirname,'thumbs.json'))),list=all.filter(x=>!only||only.split(',').includes(x.name));fs.mkdirSync(out,{recursive:true});
+(async()=>{const s=http.createServer((q,r)=>{fs.readFile(path.join(__dirname,q.url.split('?')[0]),(e,d)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':ty[path.extname(q.url.split('?')[0])]||'application/octet-stream'});r.end(d)})}).listen(0);
+const br=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+for(const c of list){const land=c.film.startsWith('main'),p=await br.newPage({viewport:land?{width:1920,height:1080}:{width:1080,height:1920}});p.on('pageerror',e=>console.log(c.name,'ERR',e.stack));
+await p.goto(`http://localhost:${s.address().port}/${c.film=='reel01'?'reel01/index.html':'page.html?film='+c.film}`);await p.waitForFunction('window.ready',null,{timeout:60000});
+await p.evaluate(async c=>{const land=innerWidth>innerHeight;await document.fonts.load('800 100px Anek','ক');seek(c.u*60/88*4);
+ if(c.cam||c.off){const L=await import('./lib.js');if(c.cam){L.cam.position.set(...c.cam.slice(0,3));L.cam.lookAt(...c.cam.slice(3))}if(c.off)L.cam.setViewOffset(innerWidth,innerHeight,...c.off,innerWidth,innerHeight);L.cam.updateProjectionMatrix();if(c.noball)L.ball.visible=false;L.rd.render(L.S,L.cam)}
+ const st=document.createElement('style');st.textContent=`#txt,.t,#dots,#fl,#scr,#scrim,#low,#rec,#vf${c.hide?','+c.hide:''}{display:none!important}
+ #th{position:absolute;inset:0;z-index:99}#sh{position:absolute;inset:0}#tx{position:absolute;display:flex;flex-direction:column;align-items:${land?'flex-start':'center'};gap:${land?22:20}px}
+ #tx div{font-family:Anek;font-weight:800;line-height:1.12;white-space:nowrap;letter-spacing:-.012em}#tx .k{border-radius:26px;padding:.15em .26em .15em;box-shadow:0 14px 0 #0000002e}
+ #bd{position:absolute;border-radius:50%;background:#EF3C39;color:#fff6e2;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Anek;font-weight:800;line-height:.95;box-shadow:0 0 0 14px #fff6e2,0 22px 50px #0006}#bd small{font-size:.36em;line-height:1.1}
+ #bar{position:absolute;left:0;right:0;bottom:0;height:${land?20:22}px;background:linear-gradient(90deg,#AB2C37 0 34%,#F9A41B 34% 67%,#EF3C39 67%)}`;document.head.append(st);
+ const D=c.dark,bg=D?'40,16,24':'240,229,202',W=land?c.w||860:c.w||920,h=document.createElement('div');h.id='th';
+ const top=!c.bottom;h.innerHTML=`<div id=sh style="background:linear-gradient(${land?'90deg':top?'180deg':'0deg'},rgba(${bg},.99) 0,rgba(${bg},.95) ${c.g?c.g[0]:land?36:31}%,rgba(${bg},0) ${c.g?c.g[1]:land?57:46}%)"></div><div id=tx style="${land?`left:84px;top:${c.y||0}px;bottom:0;justify-content:center`:`left:0;right:0;${top?`top:${c.y||258}px`:`bottom:${c.y||215}px`}`}"></div><div id=bar></div>`+(c.badge?`<div id=bd style="left:${c.badge[1]}px;top:${c.badge[2]}px;width:${c.badge[3]}px;height:${c.badge[3]}px;font-size:${c.badge[3]*(c.badge[4]||.62)}px">${c.badge[0]}</div>`:'');
+ document.body.append(h);const tx=document.getElementById('tx');for(const l of c.lines){const k=l[0]=='*',d=document.createElement('div');d.textContent=k?l.slice(1):l;if(k){d.className='k';d.style.background=c.slab||(D?'#F9A41B':'#AB2C37');d.style.color=(c.slab||(D?'#F9A41B':''))=='#F9A41B'?'#21110d':'#fff6e2'}else d.style.color=D?'#fff6e2':'#21110d';tx.append(d);d.style.fontSize='100px';const z=Math.min(land?230:250,100*W/d.offsetWidth);d.style.fontSize=z+'px'}
+ const pl=document.getElementById('pill');if(pl)pl.style.opacity=1;for(const i of['pill','lock']){const e=document.getElementById(i);if(e)e.style.zIndex=100}},c);
+await p.screenshot({path:path.join(out,c.name+'.jpg'),type:'jpeg',quality:92});await p.close()}
+await br.close();s.close()})();

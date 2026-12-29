@@ -1,0 +1,20 @@
+[
+{"name": "day1_main", "film": "main01", "u": 0.95, "dark": 1, "lines": ["অতিথিরা যা", "*দেখেন না!"], "badge": ["A to Z<small>পেছনের গল্প</small>", 1590, 60, 270, 0.3]},
+{"name": "day1_reel1", "film": "reel01", "u": 5.45, "dark": 1, "lines": ["এই জায়গাটা", "*ছিল খালি!"], "g": [27, 38]},
+{"name": "day1_reel2", "film": "reel02", "u": 3.75, "lines": ["ইভেন্টের আগের রাতে", "*৮টা ফোন!"], "g": [29, 36], "w": 860},
+{"name": "day2_main", "film": "main02", "u": 0.9, "dark": 1, "lines": ["ইভেন্ট করছেন?", "*একটু থামুন!"], "badge": ["১০<small>প্রশ্ন</small>", 1560, 60, 290, 0.5]},
+{"name": "day2_reel1", "film": "reel03", "u": 10.2, "dark": 1, "bottom": 1, "lines": ["কোনটা সেরা?", "*১, ২ নাকি ৩?"], "y": 95, "w": 700, "g": [24, 31]},
+{"name": "day2_reel2", "film": "reel04", "u": 5.3, "lines": ["চেয়ার বসাতে", "*এই ৩ ভুল!"], "slab": "#EF3C39", "g": [30, 38], "w": 840},
+{"name": "day3_main", "film": "main03", "u": 27.3, "lines": ["ইভেন্টের খবর", "*পত্রিকায়?"]},
+{"name": "day3_reel1", "film": "reel05", "u": 4, "dark": 1, "lines": ["ইভেন্ট শেষ?", "*গল্প শুরু!"], "w": 840, "g": [30, 40]},
+{"name": "day3_reel2", "film": "reel06", "u": 5.95, "bottom": 1, "lines": ["খবর হলো না?", "*লাগে ৩টা জিনিস"]},
+{"name": "day4_main", "film": "main04", "u": 22.7, "lines": ["কথাই যদি", "*বোঝা না যায়?"]},
+{"name": "day4_reel1", "film": "reel07", "u": 1, "bottom": 1, "lines": ["মাইক কেন", "*চিৎকার করে?"], "slab": "#EF3C39"},
+{"name": "day4_reel2", "film": "reel08", "u": 1.2, "lines": ["সামনে বসবেন", "*নাকি পেছনে?"], "g": [30, 40]},
+{"name": "day5_main", "film": "main05", "u": 13.6, "lines": ["LED নেওয়ার আগে", "*৬টা জিনিস!"], "w": 790},
+{"name": "day5_reel1", "film": "reel09", "u": 6.15, "lines": ["এই পর্দাটা", "*একটা নয়!"]},
+{"name": "day5_reel2", "film": "reel10", "u": 8.6, "bottom": 1, "lines": ["ব্যানার", "*নাকি LED?"]},
+{"name": "day6_main", "film": "main06", "u": 5.5, "lines": ["অতিথিকে", "*দেখবে কে?"]},
+{"name": "day6_reel1", "film": "reel11", "u": 1.0, "dark": 1, "lines": ["আজ আপনিই", "*অতিথি!"]},
+{"name": "day6_reel2", "film": "reel12", "u": 0.8, "bottom": 1, "lines": ["গেটে এত", "*ভিড় কেন?"], "slab": "#EF3C39"}
+]
