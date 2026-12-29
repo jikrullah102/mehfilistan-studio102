@@ -12,10 +12,14 @@ Services: stage decoration, LED, sound, lighting, branding, media coverage, docu
 - Mood: joy and excitement, not sad or emotional.
 - Music: the owner supplies it. Only duff and vocals, no instruments. `music/mehfilistan_theme_*` is a temporary stand-in (88 BPM; scenes are cut to its bars).
 - Voice: the text-to-speech voices were rejected. Put all words on screen until the owner sends a recording.
+- Every video must look different from the others: its own set, backdrop shape and content. Only the colours, logo and overall finish stay the same.
+- Scale: the owner runs very large programmes. Backdrops must be huge (60-90 m wide sets, fields of chairs). Use the sets in `studio/grand.js`, or add a new one; do not reuse the small day-one venue.
+- Media coverage means getting the event into newspapers and onto TV news. It is not filming. Highlight it well; never show real papers' or channels' names. Documentary is the filming service.
 - Never invent numbers, clients, reviews or prices.
 
 ## How it works
 - `studio/lib.js`: venue, lights, logo, text, ball, end card. `pose({t,b,D,nt})` shows the venue; `D` holds each element's start time in seconds, `nt` is night (0-1).
+- `studio/grand.js`: large sets `arena()` (round screen, reel03), `palace()` (arcade and domes, reel04), `shell()` (concentric arcs, main02), plus `air`, `seats`, `banner`, `beams`, `confetti`, `led`, `plan`. Call `scale(true)` for them, `scale(false)` for small props.
 - A film is `studio/<name>.js`: sets `window.FILM`, exports nothing, defines `window.seek(t)`, sets `window.ready`. Names starting with `main` render at 1920x1080, others at 1080x1920.
 - `reel01` is standalone in `studio/reel01/`.
 - Test: `bash sheet.sh <film> <outdir> <bars,..> <bars,..> 6x2` makes a contact sheet; times are in bars (2.727 s). Not for reel01.
