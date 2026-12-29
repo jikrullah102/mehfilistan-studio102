@@ -20,6 +20,7 @@ Services: stage decoration, LED, sound, lighting, branding, media coverage, docu
 ## How it works
 - `studio/lib.js`: venue, lights, logo, text, ball, end card. `pose({t,b,D,nt})` shows the venue; `D` holds each element's start time in seconds, `nt` is night (0-1).
 - `studio/grand.js`: large sets `arena()` (round screen, reel03), `palace()` (arcade and domes, reel04), `shell()` (concentric arcs, main02), plus `air`, `seats`, `banner`, `beams`, `confetti`, `led`, `plan`. Call `scale(true)` for them, `scale(false)` for small props.
+- `studio/press.js`: newspaper and TV news cards for media coverage scenes (used in reel01, main01).
 - A film is `studio/<name>.js`: sets `window.FILM`, exports nothing, defines `window.seek(t)`, sets `window.ready`. Names starting with `main` render at 1920x1080, others at 1080x1920.
 - `reel01` is standalone in `studio/reel01/`.
 - Test: `bash sheet.sh <film> <outdir> <bars,..> <bars,..> 6x2` makes a contact sheet; times are in bars (2.727 s). Not for reel01.
