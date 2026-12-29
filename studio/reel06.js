@@ -1,5 +1,5 @@
 // Three things news needs: a wall of TV screens
-window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:80,y:360,s:.43}};document.body.style.cssText='--w:1080px;--h:1920px';
+window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:108,y:360,s:.43}};document.body.style.cssText='--w:1080px;--h:1920px';
 const {T,S,B,$,P,cl,lerp,io,ex,so,rd,cam,ball,hop,setBall,mkText,runText,ending,ctex,box,grp,mCream,mMar,mGold,MA,AM,RE,IN,RBG,lit}=await import('./lib.js');
 const N=await import('./news.js'),{scale,air,confetti,photo,folds,tvwall,clock,camera,glide,basic}=N;scale(true);$('tg').textContent='ইভেন্টের A to Z, এক ঠিকানায়';
 const css=document.createElement('style');css.textContent='.t,.t.hook{top:1385px!important;bottom:auto!important}#low{position:absolute;left:0;right:0;bottom:0;height:780px}#fl{position:absolute;inset:0;background:#fffaf0;opacity:0}';document.head.append(css);$('vig').insertAdjacentHTML('afterend','<div id=low></div>');$('extra').innerHTML='<div id=fl></div>';

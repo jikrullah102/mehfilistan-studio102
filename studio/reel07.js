@@ -1,5 +1,5 @@
 // Why a microphone screams: equaliser stage
-window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:80,y:360,s:.43}};const K=await import('./kit.js'),{T,S,B,P,cl,lerp,io,ex,so,g,crowd,ripples,array,pop,E1,box,mInk,mGold,mCream,grp,confetti}=K,{equal,mic,fader}=await import('./sets4.js');K.setup('bottom');
+window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:108,y:360,s:.43}};const K=await import('./kit.js'),{T,S,B,P,cl,lerp,io,ex,so,g,crowd,ripples,array,pop,E1,box,mInk,mGold,mCream,grp,confetti}=K,{equal,mic,fader}=await import('./sets4.js');K.setup('bottom');
 const A=equal(),m=mic(),fd=fader(),sp=grp(S),arr=array(0,14.5,0,12,sp),cr=crowd(1),r1=ripples(5,S,1,['#EF3C39','#F9A41B']),cf=confetti([[-26,3,12],[26,3,12]]);box(4,2,3,mInk,0,1,-.3,sp,.1);
 const Z=17,X=7;
 K.film({layout:'bottom',SC:1.8,tx:[[-.3,1.4,{h:['মাইক হঠাৎ',g('চিৎকার করে কেন?')]}],[1.4,3.6,{h:['শব্দটা আটকে যায়',g('একই চক্রে')],p:['স্পিকারের শব্দ আবার মাইকে ঢোকে']}],[3.6,5.6,{n:'১',h:['মাইক সরান'],p:['স্পিকারের সামনে নয়, পেছনে রাখুন']}],[5.6,7.6,{n:'২',h:['মুখের কাছে ধরুন'],p:['দূরে ধরলে ভলিউম বাড়াতে হয়']}],[7.6,9.4,{n:'৩',h:['ধীরে বাড়ান'],p:['শব্দ কাঁপতে শুরু করলেই থামুন']}],[9.4,11,{h:['স্পষ্ট কথা,',g('নিশ্চিন্ত আয়োজন')]}]],

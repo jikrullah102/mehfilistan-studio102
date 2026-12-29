@@ -1,5 +1,5 @@
 // One LED wall out of many cabinets: receding portal stage
-window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:80,y:360,s:.43}};const K=await import('./kit.js'),{T,S,B,P,cl,lerp,io,ex,so,g,E1,box,mInk,mGold,mAmb,mCream,grp,confetti}=K,{portal}=await import('./sets5.js');K.setup('top');
+window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:108,y:360,s:.43}};const K=await import('./kit.js'),{T,S,B,P,cl,lerp,io,ex,so,g,E1,box,mInk,mGold,mAmb,mCream,grp,confetti}=K,{portal}=await import('./sets5.js');K.setup('top');
 const A=portal(),cf=confetti([[-24,3,12],[24,3,12],[-9,3,16],[9,3,16]]),F=grp(S),bars=[];for(let i=0;i<=8;i++)bars.push([box(.35,21.6,.35,mInk,-16.8+i*4.2,14.9,-10.9,F,.03),1,i]);for(let i=0;i<=5;i++)bars.push([box(34.2,.35,.35,mInk,0,4.2+i*4.2,-10.8,F,.03),0,i]);
 const BAD=106,bp=[5.25,19.2,-9];
 K.film({layout:'top',SC:2.1,tx:[[-.3,1.4,{h:['এই বিশাল পর্দা',g('আসলে একটা নয়!')]}],[1.4,3,{h:['অনেক টুকরো',g('জোড়া দিয়ে তৈরি')]}],[3,5,{n:'১',h:['কাঠামো দাঁড়ায়'],p:['মাপমতো, সোজা আর মজবুত']}],[5,7.2,{n:'২',h:['টুকরো জোড়া লাগে'],p:['একটার গায়ে আরেকটা, ফাঁক ছাড়া']}],[7.2,9.4,{n:'৩',h:['সব আলো মেলানো হয়'],p:['একটা টুকরোও যেন আলাদা না লাগে']}],[9.4,11,{h:['শত টুকরো,',g('একটাই দৃশ্য')]}]],

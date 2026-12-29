@@ -1,5 +1,5 @@
 // Front row versus back row: ribbon stage
-window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:80,y:360,s:.43}};const K=await import('./kit.js'),{T,S,B,P,cl,lerp,io,ex,so,g,ripples,array,tower,pop,E1,box,mInk,mCream,mGold,mMar,grp,confetti}=K,{ribbons}=await import('./sets4.js');K.setup('top');
+window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:108,y:360,s:.43}};const K=await import('./kit.js'),{T,S,B,P,cl,lerp,io,ex,so,g,ripples,array,tower,pop,E1,box,mInk,mCream,mGold,mMar,grp,confetti}=K,{ribbons}=await import('./sets4.js');K.setup('top');
 const A=ribbons(),r=[ripples(5),ripples(5),ripples(4),ripples(4)],cf=confetti([[-24,3,12],[24,3,12],[-9,3,16],[9,3,16]]);
 const fl=[-1,1].map(s=>{const G=grp(S);for(let i=0;i<3;i++)box(5,3.6,3.6,mInk,0,1.9+i*3.7,0,G,.15),box(5.1,.2,3.7,mGold,0,3.7+i*3.7,0,G,0);G.position.set(s*17,0,16);return G}),hi=[-1,1].map(s=>{const G=grp(S);tower(0,0,31,G);const a=array(-s*3.6,27,2,11,G);G.position.set(s*26,0,8);return[G,a]}),mid=[-1,1].map(s=>{const G=grp(S);tower(0,0,15,G);array(0,14,1.8,5,G);G.position.set(s*24.5,0,41);return G});
 const col={hot:new T.Color('#ff6a5e'),ok:new T.Color('#ffd27a'),lo:new T.Color('#b9b0a0')},tmp=new T.Color();const pick=(v,c)=>v>1.15?c.copy(col.ok).lerp(col.hot,cl((v-1.15)/.6)):c.copy(col.lo).lerp(col.ok,cl((v-.25)/.5));

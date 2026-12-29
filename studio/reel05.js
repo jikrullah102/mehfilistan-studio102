@@ -1,5 +1,5 @@
 // The event ends, the news begins: umbrellas, printing press, stacks, TV
-window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:80,y:360,s:.43}};document.body.style.cssText='--w:1080px;--h:1920px';
+window.FILM={W:1080,H:1920,fov:46,bgx:0,end:{x:108,y:360,s:.43}};document.body.style.cssText='--w:1080px;--h:1920px';
 const {T,S,B,$,P,cl,lerp,io,ex,so,rd,cam,hop,setBall,mkText,runText,ending,grow}=await import('./lib.js');
 const {scale,air,confetti,photo,umbrellas,pressMachine,stacks,tvTex,tvSet,paperTex,glide}=await import('./news.js');scale(true);$('tg').textContent='ইভেন্টের A to Z, এক ঠিকানায়';
 const U=umbrellas(),ph=photo(1280,720,()=>{air(3,1);U.up(3,1);cam.position.set(-12,8,98);cam.lookAt(0,13,0)}),pt=paperTex(ph),PM=pressMachine(pt),ST=stacks(pt,7,9,7.6,9.2,34),tv=tvTex(ph),TV=tvSet(tv.x,34),cf=confetti([[-22,3,14],[22,3,14],[-8,3,22],[8,3,22]]),G=k=>`<b class=g>${k}</b>`;

@@ -15,6 +15,7 @@ Services: stage decoration, LED, sound, lighting, branding, media coverage, docu
 - Every video must look different from the others: its own set, backdrop shape and content. Only the colours, logo and overall finish stay the same.
 - Scale: the owner runs very large programmes. Backdrops must be huge (60-90 m wide sets, fields of chairs). Use the sets in `studio/grand.js`, or add a new one; do not reuse the small day-one venue.
 - Media coverage means getting the event into newspapers and onto TV news. It is not filming. Highlight it well; never show real papers' or channels' names. Documentary is the filming service.
+- End card: mehfilistan.com goes in a straight line below, never vertical at the side of the logo.
 - Never invent numbers, clients, reviews or prices.
 
 ## How it works
