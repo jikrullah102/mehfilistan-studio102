@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Anek;src:url(../fonts/AnekBangla.ttf);font-weight:100 800;font-stretch:75% 125%}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#EDE1C4;font-family:Anek;color:#21110d;position:relative}
+#c canvas,#vig{position:absolute;inset:0;width:1080px;height:1920px}
+#vig{background:radial-gradient(ellipse 85% 65% at 50% 52%,#0000 55%,#7a4a2030 100%)}
+#lock{position:absolute;top:112px;left:0;width:1080px;height:84px}
+.t{position:absolute;left:60px;right:60px;top:252px;text-align:center;opacity:0}
+.t .n{font:700 50px/1 Anek;color:#c67a08;margin-bottom:18px}
+.m{overflow:hidden;padding:14px 0 6px;margin:-14px 0 -6px}.m>span{display:inline-block;white-space:nowrap}
+.t h1{font:800 122px/1.2 Anek;letter-spacing:-.01em}.t.hook{top:290px}.t.hook h1{font-size:128px}
+.t p{font:500 52px/1.4 Anek;margin-top:6px}.g{color:#AB2C37}
+#vf{position:absolute;inset:0;opacity:0}#vf i{position:absolute;width:96px;height:96px;border:6px solid #21110d}
+#rec{position:absolute;left:112px;top:1318px;font:600 40px/1 Anek;display:flex;gap:16px;align-items:center;background:#21110d;color:#EDE1C4;border-radius:40px;padding:18px 30px 12px}#rec b{width:26px;height:26px;border-radius:50%;background:#EF3C39;margin-top:-6px}
+#end{position:absolute;inset:0;background:#EDE1C4;display:none}#end svg{position:absolute;left:80px;top:360px}
+#tg,#cta{position:absolute;left:0;width:1020px;text-align:center}#tg{top:1390px;font:700 60px/1.3 Anek}#cta{top:1510px}
+#cta span{display:inline-block;background:#AB2C37;color:#fff6e2;font:600 50px/1 Anek;border-radius:70px;padding:36px 60px 28px}
+#url{position:absolute;right:52px;top:370px;height:940px;writing-mode:vertical-rl;font:800 104px/1 Anek;font-stretch:75%;letter-spacing:.012em;color:#F9A41B;overflow:hidden}
+#dot{position:absolute;left:0;top:0;width:200px;height:200px;margin:-100px;border-radius:50%;background:#EF3C39;display:none}
+</style><div id=c></div><div id=vig></div><div id=lock></div><div id=txt></div>
+<div id=vf><i style="left:80px;top:640px;border-right:0;border-bottom:0"></i><i style="right:80px;top:640px;border-left:0;border-bottom:0"></i><i style="left:80px;top:1410px;border-right:0;border-top:0"></i><i style="right:80px;top:1410px;border-left:0;border-top:0"></i><div id=rec><b></b><span id=tc></span></div></div>
+<div id=end><div id=lg></div><div id=url>MEHFILISTAN.COM</div><div id=tg>ইভেন্টের A to Z, এক ঠিকানায়</div><div id=cta><span>তারিখটা জানিয়ে ইনবক্স করুন</span></div></div><div id=dot></div>
+<script type=importmap>{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script><script type=module src=scene.js></script>
