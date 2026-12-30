@@ -12,6 +12,7 @@ Services: stage decoration, LED, sound, lighting, branding, media coverage, docu
 - Mood: joy and excitement, not sad or emotional.
 - Music: the owner supplies it. Only duff and vocals, no instruments. `music/mehfilistan_theme_*` is a temporary stand-in (88 BPM; scenes are cut to its bars).
 - Voice: the text-to-speech voices were rejected. Put all words on screen until the owner sends a recording.
+- Ten-day plan: days 7-10 are scripted in `scripts/day07.md` to `day10.md` (documentary, stage, branding, lighting), each with on-screen text, spoken version, set, thumbnail hook and caption. Not animated yet.
 - Voice films: follow `scripts/voice_style.md` (pace and structure of the owner's sample; words appear as they are spoken). Never copy the sample's voice, art or text.
 - Every video must look different from the others: its own set, backdrop shape and content. Only the colours, logo and overall finish stay the same.
 - Scale: the owner runs very large programmes. Backdrops must be huge (60-90 m wide sets, fields of chairs). Use the sets in `studio/grand.js`, or add a new one; do not reuse the small day-one venue.
